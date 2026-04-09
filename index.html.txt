@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Art of Madhubani</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Art of Madhubani</h1>
+  <p>Exploring the beauty of traditional Mithila paintings</p>
+</header>
+
+<nav>
+  <button onclick="showSection('story')">Story</button>
+  <button onclick="showSection('pattern')">Pattern</button>
+  <button onclick="showSection('restore')">Restoration</button>
+  <button onclick="showSection('learn')">Learn</button>
+</nav>
+
+<section id="story" class="content">
+  <h2>Upload Madhubani Painting</h2>
+  <input type="file" id="imageUpload" accept="image/*">
+  <img id="preview" />
+
+  <button onclick="generateStory()">Generate Story</button>
+
+  <div id="result">
+    <p>Upload an image to see its story...</p>
+  </div>
+</section>
+
+<section id="pattern" class="content hidden">
+  <h2>Pattern Completion</h2>
+  <p>Traditional motifs like fish, peacock, lotus can be extended into patterns.</p>
+</section>
+
+<section id="restore" class="content hidden">
+  <h2>Restoration</h2>
+  <p>AI-inspired restoration concept for damaged paintings.</p>
+</section>
+
+<section id="learn" class="content hidden">
+  <h2>Learning Guide</h2>
+  <p>Step-by-step Madhubani painting techniques for beginners.</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

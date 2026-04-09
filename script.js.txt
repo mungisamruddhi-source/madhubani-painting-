@@ -1,0 +1,24 @@
+function showSection(sectionId) {
+  const sections = document.querySelectorAll(".content");
+  sections.forEach(sec => sec.classList.add("hidden"));
+
+  document.getElementById(sectionId).classList.remove("hidden");
+}
+
+// Image preview
+document.getElementById("imageUpload").addEventListener("change", function (e) {
+  const file = e.target.files[0];
+  const reader = new FileReader();
+
+  reader.onload = function () {
+    document.getElementById("preview").src = reader.result;
+  };
+
+  if (file) reader.readAsDataURL(file);
+});
+
+// Fake AI story (since no API)
+function generateStory() {
+  document.getElementById("result").innerHTML =
+    "<p>This Madhubani painting represents traditional themes such as nature, mythology, and harmony. Common symbols like fish symbolize prosperity, while peacocks represent love and beauty.</p>";
+}
